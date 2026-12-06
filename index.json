@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T23:35:37.883573",
+  "generated_at": "2026-12-06T14:50:44.351927",
   "version": "2.0",
-  "total_servers": 45,
+  "total_servers": 50,
   "repository": "kiehr1/vpngate",
   "base_url": "https://raw.githubusercontent.com/kiehr1/vpngate/main/",
   "protocols": [
@@ -9,130 +9,90 @@
     "udp"
   ],
   "countries": {
-    "CA": {
-      "total": 1,
-      "protocols": {
-        "tcp": {
-          "total": 1,
-          "servers": [
-            {
-              "id": 1,
-              "hostname": "vpn491348575",
-              "ip": "184.68.30.116",
-              "port": "1697",
-              "protocol": "tcp",
-              "uptime": 995.4099547222222,
-              "speed": 18.42252,
-              "config_path": "CA/tcp/server_1_tcp.ovpn"
-            }
-          ]
-        }
-      }
-    },
-    "FR": {
-      "total": 1,
-      "protocols": {
-        "tcp": {
-          "total": 1,
-          "servers": [
-            {
-              "id": 1,
-              "hostname": "vpn853315731",
-              "ip": "90.11.97.26",
-              "port": "1718",
-              "protocol": "tcp",
-              "uptime": 77.17634361111111,
-              "speed": 158.950788,
-              "config_path": "FR/tcp/server_1_tcp.ovpn"
-            }
-          ]
-        }
-      }
-    },
     "JP": {
-      "total": 32,
+      "total": 33,
       "protocols": {
         "tcp": {
-          "total": 30,
+          "total": 31,
           "servers": [
             {
               "id": 1,
-              "hostname": "vpn324264097",
-              "ip": "210.203.218.53",
-              "port": "1937",
+              "hostname": "vpn356607128",
+              "ip": "180.198.151.58",
+              "port": "1617",
               "protocol": "tcp",
-              "uptime": 177.02939916666668,
-              "speed": 710.662328,
+              "uptime": 331.49861194444446,
+              "speed": 941.908179,
               "config_path": "JP/tcp/server_1_tcp.ovpn"
             },
             {
               "id": 2,
-              "hostname": "vpn665363301",
-              "ip": "126.214.226.73",
-              "port": "1838",
+              "hostname": "public-vpn-119",
+              "ip": "219.100.37.113",
+              "port": "443",
               "protocol": "tcp",
-              "uptime": 77.17634361111111,
-              "speed": 701.133776,
+              "uptime": 1039.5733722222221,
+              "speed": 872.562584,
               "config_path": "JP/tcp/server_2_tcp.ovpn"
             },
             {
               "id": 3,
-              "hostname": "vpn825186256",
-              "ip": "14.101.10.239",
-              "port": "1352",
+              "hostname": "vpn302011527",
+              "ip": "202.79.65.106",
+              "port": "1918",
               "protocol": "tcp",
-              "uptime": 28.002176944444443,
-              "speed": 693.625339,
+              "uptime": 26.343611944444444,
+              "speed": 858.981275,
               "config_path": "JP/tcp/server_3_tcp.ovpn"
             },
             {
               "id": 4,
-              "hostname": "laud",
-              "ip": "115.179.206.241",
+              "hostname": "public-vpn-37",
+              "ip": "219.100.37.1",
               "port": "443",
               "protocol": "tcp",
-              "uptime": 995.4099547222222,
-              "speed": 656.747857,
+              "uptime": 1039.5768916666666,
+              "speed": 833.571269,
               "config_path": "JP/tcp/server_4_tcp.ovpn"
             },
             {
               "id": 5,
-              "hostname": "vpn156555613",
-              "ip": "106.156.229.156",
-              "port": "1386",
+              "hostname": "public-vpn-0",
+              "ip": "219.100.37.18",
+              "port": "443",
               "protocol": "tcp",
-              "uptime": 80.87995472222222,
-              "speed": 601.637902,
+              "uptime": 1039.5753880555555,
+              "speed": 775.344623,
               "config_path": "JP/tcp/server_5_tcp.ovpn"
             },
             {
               "id": 6,
-              "hostname": "public-vpn-240",
-              "ip": "219.100.37.216",
-              "port": "443",
+              "hostname": "vpn993894201",
+              "ip": "111.238.186.43",
+              "port": "1651",
               "protocol": "tcp",
-              "uptime": 1024.3435763888888,
-              "speed": 593.340549,
+              "uptime": 26.343611944444444,
+              "speed": 755.076508,
               "config_path": "JP/tcp/server_6_tcp.ovpn"
             },
             {
               "id": 7,
-              "hostname": "vpn666319855",
-              "ip": "126.47.122.40",
-              "port": "1662",
+              "hostname": "vpn537901911",
+              "ip": "122.208.10.185",
+              "port": "1388",
               "protocol": "tcp",
-              "uptime": 180.47162138888888,
-              "speed": 585.633866,
+              "uptime": 26.343611944444444,
+              "speed": 628.665132,
               "config_path": "JP/tcp/server_7_tcp.ovpn"
             },
             {
               "id": 8,
-              "hostname": "public-vpn-38",
-              "ip": "219.100.37.2",
+              "hostname": "public-vpn-105",
+              "ip": "219.100.37.85",
               "port": "443",
               "protocol": "tcp",
-              "uptime": 1024.3503516666667,
-              "speed": 508.36295,
+              "uptime": 1039.5660344444445,
+              "speed": 626.362213,
               "config_path": "JP/tcp/server_8_tcp.ovpn"
             },
             {
@@ -141,219 +101,229 @@
               "ip": "219.100.37.99",
               "port": "443",
               "protocol": "tcp",
-              "uptime": 1024.3402675,
-              "speed": 477.935429,
+              "uptime": 1039.5730516666667,
+              "speed": 599.572008,
               "config_path": "JP/tcp/server_9_tcp.ovpn"
             },
             {
               "id": 10,
-              "hostname": "public-vpn-61",
-              "ip": "219.100.37.51",
+              "hostname": "laud",
+              "ip": "115.179.206.241",
               "port": "443",
               "protocol": "tcp",
-              "uptime": 1024.3436452777778,
-              "speed": 461.836099,
+              "uptime": 1011.1022230555556,
+              "speed": 488.039102,
               "config_path": "JP/tcp/server_10_tcp.ovpn"
             },
             {
               "id": 11,
-              "hostname": "public-vpn-183",
-              "ip": "219.100.37.161",
+              "hostname": "public-vpn-97",
+              "ip": "219.100.37.83",
               "port": "443",
               "protocol": "tcp",
-              "uptime": 1024.349511111111,
-              "speed": 374.468477,
+              "uptime": 1039.5772808333334,
+              "speed": 475.414907,
               "config_path": "JP/tcp/server_11_tcp.ovpn"
             },
             {
               "id": 12,
-              "hostname": "vpn564421139",
-              "ip": "164.70.137.225",
-              "port": "1220",
+              "hostname": "public-vpn-66",
+              "ip": "219.100.37.52",
+              "port": "443",
               "protocol": "tcp",
-              "uptime": 245.0649547222222,
-              "speed": 321.33395,
+              "uptime": 1039.56946,
+              "speed": 471.291491,
               "config_path": "JP/tcp/server_12_tcp.ovpn"
             },
             {
               "id": 13,
-              "hostname": "public-vpn-151",
-              "ip": "219.100.37.120",
+              "hostname": "public-vpn-195",
+              "ip": "219.100.37.195",
               "port": "443",
               "protocol": "tcp",
-              "uptime": 1024.3429530555557,
-              "speed": 276.561536,
+              "uptime": 1039.5755852777777,
+              "speed": 315.468874,
               "config_path": "JP/tcp/server_13_tcp.ovpn"
             },
             {
               "id": 14,
-              "hostname": "public-vpn-241",
-              "ip": "219.100.37.182",
+              "hostname": "public-vpn-187",
+              "ip": "219.100.37.179",
               "port": "443",
               "protocol": "tcp",
-              "uptime": 1024.3477294444444,
-              "speed": 250.726066,
+              "uptime": 1039.5697927777778,
+              "speed": 288.808385,
               "config_path": "JP/tcp/server_14_tcp.ovpn"
             },
             {
               "id": 15,
-              "hostname": "public-vpn-157",
-              "ip": "219.100.37.111",
-              "port": "443",
-              "protocol": "tcp",
-              "uptime": 1024.3391391666667,
-              "speed": 231.958629,
-              "config_path": "JP/tcp/server_15_tcp.ovpn"
-            },
-            {
-              "id": 16,
-              "hostname": "public-vpn-233",
-              "ip": "219.100.37.173",
-              "port": "443",
-              "protocol": "tcp",
-              "uptime": 1024.3392463888888,
-              "speed": 227.101982,
-              "config_path": "JP/tcp/server_16_tcp.ovpn"
-            },
-            {
-              "id": 17,
-              "hostname": "public-vpn-165",
-              "ip": "219.100.37.127",
-              "port": "443",
-              "protocol": "tcp",
-              "uptime": 1024.333005,
-              "speed": 222.192302,
-              "config_path": "JP/tcp/server_17_tcp.ovpn"
-            },
-            {
-              "id": 18,
               "hostname": "public-vpn-221",
               "ip": "219.100.37.184",
               "port": "443",
               "protocol": "tcp",
-              "uptime": 1024.3485291666666,
-              "speed": 221.784076,
+              "uptime": 1039.5756816666667,
+              "speed": 275.864995,
+              "config_path": "JP/tcp/server_15_tcp.ovpn"
+            },
+            {
+              "id": 16,
+              "hostname": "public-vpn-210",
+              "ip": "219.100.37.198",
+              "port": "443",
+              "protocol": "tcp",
+              "uptime": 1039.5771194444444,
+              "speed": 271.293467,
+              "config_path": "JP/tcp/server_16_tcp.ovpn"
+            },
+            {
+              "id": 17,
+              "hostname": "public-vpn-134",
+              "ip": "219.100.37.104",
+              "port": "443",
+              "protocol": "tcp",
+              "uptime": 1039.56507,
+              "speed": 269.047835,
+              "config_path": "JP/tcp/server_17_tcp.ovpn"
+            },
+            {
+              "id": 18,
+              "hostname": "public-vpn-213",
+              "ip": "219.100.37.200",
+              "port": "443",
+              "protocol": "tcp",
+              "uptime": 1039.5674041666666,
+              "speed": 253.034321,
               "config_path": "JP/tcp/server_18_tcp.ovpn"
             },
             {
               "id": 19,
-              "hostname": "public-vpn-113",
-              "ip": "219.100.37.100",
+              "hostname": "public-vpn-123",
+              "ip": "219.100.37.89",
               "port": "443",
               "protocol": "tcp",
-              "uptime": 1024.3428802777778,
-              "speed": 214.810192,
+              "uptime": 1039.5675830555556,
+              "speed": 247.287237,
               "config_path": "JP/tcp/server_19_tcp.ovpn"
             },
             {
               "id": 20,
-              "hostname": "public-vpn-227",
-              "ip": "219.100.37.185",
+              "hostname": "public-vpn-64",
+              "ip": "219.100.37.23",
               "port": "443",
               "protocol": "tcp",
-              "uptime": 1024.3374191666667,
-              "speed": 214.652799,
+              "uptime": 1039.5778055555556,
+              "speed": 245.704194,
               "config_path": "JP/tcp/server_20_tcp.ovpn"
             },
             {
               "id": 21,
-              "hostname": "public-vpn-155",
-              "ip": "219.100.37.110",
+              "hostname": "public-vpn-122",
+              "ip": "219.100.37.62",
               "port": "443",
               "protocol": "tcp",
-              "uptime": 1024.3412530555556,
-              "speed": 213.547992,
+              "uptime": 1039.5726522222221,
+              "speed": 236.496407,
               "config_path": "JP/tcp/server_21_tcp.ovpn"
             },
             {
               "id": 22,
-              "hostname": "vpn603234016",
-              "ip": "220.109.55.183",
-              "port": "1768",
+              "hostname": "public-vpn-114",
+              "ip": "219.100.37.60",
+              "port": "443",
               "protocol": "tcp",
-              "uptime": 514.3632880555556,
-              "speed": 191.728684,
+              "uptime": 1039.5714925,
+              "speed": 227.313731,
               "config_path": "JP/tcp/server_22_tcp.ovpn"
             },
             {
               "id": 23,
-              "hostname": "vpn284945165",
-              "ip": "211.14.226.154",
-              "port": "1676",
+              "hostname": "public-vpn-217",
+              "ip": "219.100.37.222",
+              "port": "443",
               "protocol": "tcp",
-              "uptime": 363.1627325,
-              "speed": 134.725939,
+              "uptime": 1039.568955,
+              "speed": 223.30655,
               "config_path": "JP/tcp/server_23_tcp.ovpn"
             },
             {
               "id": 24,
-              "hostname": "vpn228618937",
-              "ip": "60.132.229.163",
-              "port": "1406",
+              "hostname": "public-vpn-129",
+              "ip": "219.100.37.103",
+              "port": "443",
               "protocol": "tcp",
-              "uptime": 194.24967694444445,
-              "speed": 93.37826,
+              "uptime": 1039.5796255555556,
+              "speed": 217.609204,
               "config_path": "JP/tcp/server_24_tcp.ovpn"
             },
             {
               "id": 25,
-              "hostname": "vpn258563631",
-              "ip": "153.232.30.226",
-              "port": "1423",
+              "hostname": "public-vpn-152",
+              "ip": "219.100.37.96",
+              "port": "443",
               "protocol": "tcp",
-              "uptime": 605.6985658333333,
-              "speed": 86.575692,
+              "uptime": 1039.5731341666667,
+              "speed": 216.978825,
               "config_path": "JP/tcp/server_25_tcp.ovpn"
             },
             {
               "id": 26,
-              "hostname": "vpn584377130",
-              "ip": "14.14.148.93",
-              "port": "1822",
+              "hostname": "public-vpn-231",
+              "ip": "219.100.37.188",
+              "port": "443",
               "protocol": "tcp",
-              "uptime": 218.13467694444444,
-              "speed": 72.890702,
+              "uptime": 1039.5709866666666,
+              "speed": 215.623315,
               "config_path": "JP/tcp/server_26_tcp.ovpn"
             },
             {
               "id": 27,
-              "hostname": "vpn528768743",
-              "ip": "112.68.252.129",
-              "port": "1205",
+              "hostname": "public-vpn-94",
+              "ip": "219.100.37.56",
+              "port": "443",
               "protocol": "tcp",
-              "uptime": 80.87995472222222,
-              "speed": 57.397247,
+              "uptime": 1039.5727036111111,
+              "speed": 207.234625,
               "config_path": "JP/tcp/server_27_tcp.ovpn"
             },
             {
               "id": 28,
-              "hostname": "vpn134976262",
-              "ip": "110.54.1.228",
-              "port": "1661",
+              "hostname": "public-vpn-228",
+              "ip": "219.100.37.220",
+              "port": "443",
               "protocol": "tcp",
-              "uptime": 245.0649547222222,
-              "speed": 49.101352,
+              "uptime": 1039.5739591666666,
+              "speed": 175.547908,
               "config_path": "JP/tcp/server_28_tcp.ovpn"
             },
             {
               "id": 29,
-              "hostname": "2i6",
-              "ip": "103.152.178.63",
-              "port": "443",
+              "hostname": "vpn591509589",
+              "ip": "113.154.67.10",
+              "port": "1944",
               "protocol": "tcp",
-              "uptime": 77.17634361111111,
-              "speed": 33.552929,
+              "uptime": 43.69444527777778,
+              "speed": 79.916117,
               "config_path": "JP/tcp/server_29_tcp.ovpn"
             },
             {
               "id": 30,
-              "hostname": "vpn221983504",
-              "ip": "125.29.103.65",
-              "port": "1299",
+              "hostname": "vpn836042621",
+              "ip": "211.128.17.88",
+              "port": "1294",
               "protocol": "tcp",
-              "uptime": 154.53995472222223,
-              "speed": 29.415371,
+              "uptime": 765.3155563888889,
+              "speed": 78.744998,
               "config_path": "JP/tcp/server_30_tcp.ovpn"
+            },
+            {
+              "id": 31,
+              "hostname": "2i6",
+              "ip": "103.152.178.63",
+              "port": "443",
+              "protocol": "tcp",
+              "uptime": 92.86861194444444,
+              "speed": 30.248942,
+              "config_path": "JP/tcp/server_31_tcp.ovpn"
             }
           ]
         },
@@ -362,129 +332,209 @@
           "servers": [
             {
               "id": 1,
-              "hostname": "vpn706006471",
-              "ip": "183.180.185.73",
-              "port": "1024",
+              "hostname": "vpn472693800",
+              "ip": "203.153.72.89",
+              "port": "1732",
               "protocol": "udp",
-              "uptime": 180.47162138888888,
-              "speed": 146.919227,
+              "uptime": 92.86861194444444,
+              "speed": 435.352443,
               "config_path": "JP/udp/server_1_udp.ovpn"
             },
             {
               "id": 2,
-              "hostname": "vpn591489135",
-              "ip": "122.133.152.245",
-              "port": "1783",
+              "hostname": "vpn393952557",
+              "ip": "160.86.192.75",
+              "port": "1195",
               "protocol": "udp",
-              "uptime": 180.47162138888888,
-              "speed": 91.32628,
+              "uptime": 189.1941675,
+              "speed": 225.045856,
               "config_path": "JP/udp/server_2_udp.ovpn"
             }
           ]
         }
       }
     },
-    "KR": {
-      "total": 9,
+    "KG": {
+      "total": 1,
       "protocols": {
         "tcp": {
-          "total": 9,
+          "total": 1,
           "servers": [
             {
               "id": 1,
-              "hostname": "vpn962393328",
-              "ip": "112.186.53.6",
-              "port": "1585",
+              "hostname": "vpn571765258",
+              "ip": "213.109.64.130",
+              "port": "1194",
               "protocol": "tcp",
-              "uptime": 154.53995472222223,
-              "speed": 544.808356,
-              "config_path": "KR/tcp/server_1_tcp.ovpn"
-            },
-            {
-              "id": 2,
-              "hostname": "vpn316272186",
-              "ip": "175.208.245.143",
-              "port": "1600",
-              "protocol": "tcp",
-              "uptime": 871.9263436111111,
-              "speed": 421.563172,
-              "config_path": "KR/tcp/server_2_tcp.ovpn"
-            },
-            {
-              "id": 3,
-              "hostname": "vpn195809939",
-              "ip": "221.165.229.38",
-              "port": "1632",
-              "protocol": "tcp",
-              "uptime": 1475.3596769444443,
-              "speed": 388.640334,
-              "config_path": "KR/tcp/server_3_tcp.ovpn"
-            },
-            {
-              "id": 4,
-              "hostname": "vpn138569675",
-              "ip": "121.148.48.93",
-              "port": "1652",
-              "protocol": "tcp",
-              "uptime": 80.87995472222222,
-              "speed": 381.794632,
-              "config_path": "KR/tcp/server_4_tcp.ovpn"
-            },
-            {
-              "id": 5,
-              "hostname": "vpn277478068",
-              "ip": "59.3.169.228",
-              "port": "1712",
-              "protocol": "tcp",
-              "uptime": 554.8427325,
-              "speed": 366.896872,
-              "config_path": "KR/tcp/server_5_tcp.ovpn"
-            },
-            {
-              "id": 6,
-              "hostname": "vpn727893093",
-              "ip": "121.149.141.149",
-              "port": "1292",
-              "protocol": "tcp",
-              "uptime": 894.7727325,
-              "speed": 100.423182,
-              "config_path": "KR/tcp/server_6_tcp.ovpn"
-            },
-            {
-              "id": 7,
-              "hostname": "vpn343390108",
-              "ip": "221.165.223.62",
-              "port": "995",
-              "protocol": "tcp",
-              "uptime": 80.87995472222222,
-              "speed": 94.810481,
-              "config_path": "KR/tcp/server_7_tcp.ovpn"
-            },
-            {
-              "id": 8,
-              "hostname": "vpn517964018",
-              "ip": "1.240.128.118",
-              "port": "1323",
-              "protocol": "tcp",
-              "uptime": 77.17634361111111,
-              "speed": 50.231899,
-              "config_path": "KR/tcp/server_8_tcp.ovpn"
-            },
-            {
-              "id": 9,
-              "hostname": "vpn669570732",
-              "ip": "203.239.250.108",
-              "port": "1548",
-              "protocol": "tcp",
-              "uptime": 154.53995472222223,
-              "speed": 1.793113,
-              "config_path": "KR/tcp/server_9_tcp.ovpn"
+              "uptime": 284.2494452777778,
+              "speed": 44.68618,
+              "config_path": "KG/tcp/server_1_tcp.ovpn"
             }
           ]
         }
       }
     },
-    "RU": {
+    "KR": {
+      "total": 11,
+      "protocols": {
+        "tcp": {
+          "total": 11,
+          "servers": [
+            {
+              "id": 1,
+              "hostname": "vpn319036584",
+              "ip": "218.152.228.104",
+              "port": "1556",
+              "protocol": "tcp",
+              "uptime": 264.4052786111111,
+              "speed": 378.531659,
+              "config_path": "KR/tcp/server_1_tcp.ovpn"
+            },
+            {
+              "id": 2,
+              "hostname": "vpn825754631",
+              "ip": "112.157.166.91",
+              "port": "1841",
+              "protocol": "tcp",
+              "uptime": 26.343611944444444,
+              "speed": 235.367819,
+              "config_path": "KR/tcp/server_2_tcp.ovpn"
+            },
+            {
+              "id": 3,
+              "hostname": "vpn883356300",
+              "ip": "222.102.95.219",
+              "port": "995",
+              "protocol": "tcp",
+              "uptime": 984.8888897222222,
+              "speed": 120.182699,
+              "config_path": "KR/tcp/server_3_tcp.ovpn"
+            },
+            {
+              "id": 4,
+              "hostname": "vpn616325763",
+              "ip": "211.38.23.246",
+              "port": "995",
+              "protocol": "tcp",
+              "uptime": 209.9419452777778,
+              "speed": 100.66164,
+              "config_path": "KR/tcp/server_4_tcp.ovpn"
+            },
+            {
+              "id": 5,
+              "hostname": "vpn644344996",
+              "ip": "222.111.8.2",
+              "port": "1628",
+              "protocol": "tcp",
+              "uptime": 96.57222305555555,
+              "speed": 94.822593,
+              "config_path": "KR/tcp/server_5_tcp.ovpn"
+            },
+            {
+              "id": 6,
+              "hostname": "vpn633946009",
+              "ip": "59.8.32.44",
+              "port": "1353",
+              "protocol": "tcp",
+              "uptime": 26.343611944444444,
+              "speed": 92.368091,
+              "config_path": "KR/tcp/server_6_tcp.ovpn"
+            },
+            {
+              "id": 7,
+              "hostname": "vpn843244898",
+              "ip": "218.37.127.4",
+              "port": "1695",
+              "protocol": "tcp",
+              "uptime": 26.343611944444444,
+              "speed": 92.337211,
+              "config_path": "KR/tcp/server_7_tcp.ovpn"
+            },
+            {
+              "id": 8,
+              "hostname": "vpn341429104",
+              "ip": "121.168.148.243",
+              "port": "995",
+              "protocol": "tcp",
+              "uptime": 92.86861194444444,
+              "speed": 88.3904,
+              "config_path": "KR/tcp/server_8_tcp.ovpn"
+            },
+            {
+              "id": 9,
+              "hostname": "vpn890053288",
+              "ip": "14.40.125.1",
+              "port": "995",
+              "protocol": "tcp",
+              "uptime": 910.4650008333333,
+              "speed": 42.770062,
+              "config_path": "KR/tcp/server_9_tcp.ovpn"
+            },
+            {
+              "id": 10,
+              "hostname": "vpn859005905",
+              "ip": "210.97.103.109",
+              "port": "1800",
+              "protocol": "tcp",
+              "uptime": 92.86861194444444,
+              "speed": 32.127924,
+              "config_path": "KR/tcp/server_10_tcp.ovpn"
+            },
+            {
+              "id": 11,
+              "hostname": "vpn698373679",
+              "ip": "123.109.244.227",
+              "port": "1911",
+              "protocol": "tcp",
+              "uptime": 1874.8063897222223,
+              "speed": 25.340224,
+              "config_path": "KR/tcp/server_11_tcp.ovpn"
+            }
+          ]
+        }
+      }
+    },
+    "RO": {
+      "total": 1,
+      "protocols": {
+        "tcp": {
+          "total": 1,
+          "servers": [
+            {
+              "id": 1,
+              "hostname": "opengw",
+              "ip": "217.138.212.62",
+              "port": "443",
+              "protocol": "tcp",
+              "uptime": 288.06472305555553,
+              "speed": 655.265872,
+              "config_path": "RO/tcp/server_1_tcp.ovpn"
+            }
+          ]
+        }
+      }
+    },
+    "SA": {
+      "total": 1,
+      "protocols": {
+        "tcp": {
+          "total": 1,
+          "servers": [
+            {
+              "id": 1,
+              "hostname": "fing",
+              "ip": "2.88.155.52",
+              "port": "992",
+              "protocol": "tcp",
+              "uptime": 43.69444527777778,
+              "speed": 16.237995,
+              "config_path": "SA/tcp/server_1_tcp.ovpn"
+            }
+          ]
+        }
+      }
+    },
+    "TH": {
       "total": 2,
       "protocols": {
         "tcp": {
@@ -492,13 +542,13 @@
           "servers": [
             {
               "id": 1,
-              "hostname": "vpn421481264",
-              "ip": "37.112.182.131",
-              "port": "1462",
+              "hostname": "vpn286302575",
+              "ip": "184.82.89.70",
+              "port": "1684",
               "protocol": "tcp",
-              "uptime": 194.24967694444445,
-              "speed": 88.223702,
-              "config_path": "RU/tcp/server_1_tcp.ovpn"
+              "uptime": 96.57222305555555,
+              "speed": 400.260784,
+              "config_path": "TH/tcp/server_1_tcp.ovpn"
             }
           ]
         },
@@ -507,13 +557,33 @@
           "servers": [
             {
               "id": 1,
-              "hostname": "vpn304677762",
-              "ip": "77.79.175.38",
-              "port": "30353",
+              "hostname": "vpn406155232",
+              "ip": "27.130.17.138",
+              "port": "1358",
               "protocol": "udp",
-              "uptime": 28.002176944444443,
-              "speed": 79.559763,
-              "config_path": "RU/udp/server_1_udp.ovpn"
+              "uptime": 43.69444527777778,
+              "speed": 421.858727,
+              "config_path": "TH/udp/server_1_udp.ovpn"
+            }
+          ]
+        }
+      }
+    },
+    "US": {
+      "total": 1,
+      "protocols": {
+        "tcp": {
+          "total": 1,
+          "servers": [
+            {
+              "id": 1,
+              "hostname": "vpn802410318",
+              "ip": "64.44.31.151",
+              "port": "5555",
+              "protocol": "tcp",
+              "uptime": 96.57222305555555,
+              "speed": 42.0,
+              "config_path": "US/tcp/server_1_tcp.ovpn"
             }
           ]
         }
